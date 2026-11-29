@@ -82,7 +82,7 @@ jobs:
       # itself, and a stock install is what proves that still works.
       - name: Install nix
         if: matrix.example == 'nix-devshell'
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
 
       - uses: actions/download-artifact@v8
         with:
